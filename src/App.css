@@ -1,0 +1,9 @@
+/* Pulse animation for loading skeleton — used by TimeSlotPicker */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.pulse {
+  animation: pulse 1.5s ease-in-out infinite;
+}
